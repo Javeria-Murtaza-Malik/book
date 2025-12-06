@@ -1,0 +1,85 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700&display=swap');
+
+/* Hero Section */
+.hero.hero--primary {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #3b82f6;
+  padding: 5rem 1rem;
+  text-align: center;
+}
+
+.hero__title {
+  font-size: 3rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.hero__subtitle {
+  font-size: 1.5rem;
+  color: #14b8a6;
+  margin-bottom: 2rem;
+}
+
+/* Buttons */
+.button--secondary {
+  background-color: #14b8a6;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 0.8rem 1.5rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.button--secondary:hover {
+  background-color: #0d9488;
+  color: #ffffff;
+}
+
+/* Cards */
+.card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+.card__header h3 {
+  color: #3b82f6;
+}
+
+.card__footer a {
+  color: #14b8a6;
+  font-weight: 600;
+}
+
+.card__footer a:hover {
+  color: #0d9488;
+}
+
+/* Row spacing */
+.row {
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Responsive cards */
+@media (max-width: 768px) {
+  .col--4 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+/* Navbar hover */
+.navbar__item:hover { 
+  color: #3b82f6 !important; 
+}
+
+/* Footer links hover */
+.footer__link-list a:hover { 
+  color: #3b82f6 !important; 
+}

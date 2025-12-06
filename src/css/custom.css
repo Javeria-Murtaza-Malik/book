@@ -1,0 +1,142 @@
+/* Import Modern Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700&display=swap');
+
+/* Global Colors */
+:root {
+  --ifm-color-primary: #ff6b6b; /* vibrant coral */
+  --ifm-color-secondary: #4ade80; /* bright green */
+  --ifm-color-background: #1e1e2f;
+  --ifm-color-background-secondary: #2a2a3f;
+  --ifm-color-text: #f5f5f5;
+
+  --ifm-font-family-base: 'Inter', sans-serif;
+  --ifm-font-family-heading: 'Poppins', sans-serif;
+}
+
+/* Hero Section */
+.hero.hero--primary {
+  background: linear-gradient(135deg, #1e1e2f 0%, #2a2a3f 100%);
+  color: var(--ifm-color-secondary);
+  padding: 6rem 1rem;
+  text-align: center;
+  border-radius: 12px;
+  margin-bottom: 3rem;
+}
+
+.hero__title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ff6b6b;
+}
+
+.hero__subtitle {
+  font-size: 1.5rem;
+  color: var(--ifm-color-secondary);
+  margin-bottom: 2.5rem;
+}
+
+/* Hero Button */
+.button--secondary {
+  background: linear-gradient(90deg, #ff6b6b, #fbbf24);
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 0.9rem 2rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: all 0.3s ease;
+}
+
+.button--secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+/* Cards */
+.card {
+  border-radius: 16px;
+  background-color: var(--ifm-color-background-secondary);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+}
+
+.card__header h3 {
+  color: #ff6b6b;
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+.card__body p {
+  color: #f5f5f5;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.card__footer a {
+  color: #4ade80;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.card__footer a:hover {
+  color: #22c55e;
+  text-decoration: underline;
+}
+
+/* Table of Contents Layout */
+.features {
+  margin-top: 3rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Responsive Cards */
+@media (max-width: 992px) {
+  .col--4 {
+    flex: 0 0 48%;
+    max-width: 48%;
+  }
+}
+
+@media (max-width: 768px) {
+  .col--4 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+/* Navbar & Footer Hover Effects */
+.navbar__item:hover,
+.footer__link-list a:hover {
+  color: #ff6b6b !important;
+}
+
+/* Code Blocks */
+code {
+  background-color: #2a2a3f;
+  color: #fbbf24;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+}
+
+/* Scrollbar (modern touch) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1e1e2f;
+}
+::-webkit-scrollbar-thumb {
+  background: #ff6b6b;
+  border-radius: 4px;
+}
